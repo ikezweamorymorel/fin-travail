@@ -1,0 +1,47 @@
+.imageFrame { 
+    background-position: center; 
+    background-repeat: no-repeat; 
+    background-size: cover; 
+    aspect-ratio: 1/1; 
+    cursor: pointer; 
+    border-radius: 6px; 
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    aspect-ratio: 1 / 1;  
+    cursor: pointer;
+    border-radius: 6px;
+    transition: transform 0.3s;
+ 
+    &:hover { 
+        scale: 1.05; 
+        transition: var(--trans-speed); 
+    } 
+    transition: var(--trans-speed); 
+} 
+.mosaique {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 10px;
+}
+
+.imageFrame:hover {
+    transform: scale(1.05);
+}
+.img1  { background-image: url('../images/img1.jpg'); }
+.img2  { background-image: url('../images/img2.jpg'); }
+.img3  { background-image: url('../images/img3.jpg'); }
+.img4  { background-image: url('../images/img4.jpg'); }
+.img5  { background-image: url('../images/img5.jpg'); }
+.img6  { background-image: url('../images/img6.jpg'); }
+.img7  { background-image: url('../images/img7.jpg'); }
+.img8  { background-image: url('../images/img8.jpg'); }
+.img9  { background-image: url('../images/img9.jpg'); }
+.img10 { background-image: url('../images/img10.jpg'); }
+.img11 { background-image: url('../images/img11.jpg'); }
+.img12 { background-image: url('../images/img12.jpg'); }
+.img13 { background-image: url('../images/img13.jpg'); }
+.img14 { background-image: url('../images/img14.avif'); }
+.img15 { background-image: url('../images/img15.webp'); }
+

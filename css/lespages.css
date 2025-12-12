@@ -1,0 +1,44 @@
+:root { 
+    --gap: 5px; 
+    --trans-speed: 0.5s; 
+} 
+* { 
+    margin: 0px; 
+    padding: 0px; 
+    box-sizing: border-box; 
+} 
+.page { 
+    height: 100vh; 
+    display: flex; 
+    flex-direction: column; 
+    max-width: 1100px; 
+    margin: auto; 
+    &>* { 
+        padding: var(--gap); 
+        margin: var(--gap); 
+    } 
+    .header { display: inline; } 
+    .footer { display: inline; } 
+    .main { 
+        flex: auto; 
+        min-height: 5vh; 
+    } 
+    .scroll { overflow-y: auto; } 
+} 
+.ellipsis { 
+    white-space: nowrap; 
+    overflow: hidden; 
+    text-overflow: ellipsis; }
+.main {
+    flex: auto;
+    min-height: 5vh;  }
+
+.footer {
+    display: inline;
+}
+.scroll {
+    overflow-y: auto;
+}
+.header {
+    display: inline;
+}

@@ -1,0 +1,55 @@
+:root { 
+    --duration: 0.75s; 
+    --detailsPadding: 25px; 
+    interpolate-size: allow-keywords; 
+} 
+summary { 
+    cursor: pointer; 
+    padding: var(--detailsPadding);
+    background-color: lightgray;
+    font-weight: bold;
+    &::marker { 
+        font-size: 1.0em; 
+    } 
+    border-radius: 10px;
+    border: 1px solid blanchedalmond
+    align-items center;
+    gap: 10px;
+} 
+details { 
+    div { 
+        /* À compléter */ font-size: larger;
+        padding: var(--detailsPadding);
+    } 
+    span { 
+        /* À compléter */  font-weight: bold;
+        font-family: monospace; 
+    } 
+    &::details-content { 
+        opacity: 0; 
+        block-size: 0; 
+        overflow-y: clip; 
+        transition: /* paramètres de l'animation */ 
+            content-visibility var(--duration) allow-discrete, 
+            opacity var(--duration), 
+            block-size var(--duration); 
+    } 
+    &[open]::details-content { 
+        opacity: 1; 
+        block-size: auto; 
+    } 
+} 
+.main h2 {
+    margin-bottom: 10px;
+}
+.main p {
+    margin-bottom: 15px;
+    color: #333;
+}
+summary::before {
+    content: "📘";
+    font-size: 1.2em;
+}
+summary::marker { 
+    font-size: 1.0em; 
+}
